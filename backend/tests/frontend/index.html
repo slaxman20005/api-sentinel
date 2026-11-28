@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Sentinel | Security Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<aside class="sidebar">
+    <h2>🛡 API Sentinel</h2>
+    <p>API SECURITY CENTER</p>
+    <nav>
+        <a href="#overview">Dashboard</a>
+        <a href="#findings">Vulnerabilities</a>
+        <a href="#tests">Security Tests</a>
+    </nav>
+    <div class="status">● Local Demo Environment</div>
+</aside>
+
+<main>
+    <header>
+        <div>
+            <p class="subtitle">APPLICATION SECURITY / ASSESSMENT</p>
+            <h1>Security Dashboard</h1>
+            <p>Monitor API security and identify vulnerabilities.</p>
+        </div>
+        <button id="scanButton" onclick="runScan()">
+            Run Security Scan
+        </button>
+    </header>
+
+    <section class="metrics" id="overview">
+        <div class="card">
+            <p>Total Tests</p>
+            <h2 id="totalTests">--</h2>
+        </div>
+        <div class="card">
+            <p>Passed Tests</p>
+            <h2 class="green" id="passedTests">--</h2>
+        </div>
+        <div class="card">
+            <p>Failed Tests</p>
+            <h2 class="red" id="failedTests">--</h2>
+        </div>
+        <div class="card">
+            <p>Vulnerabilities</p>
+            <h2 id="totalFindings">--</h2>
+        </div>
+    </section>
+
+    <section class="panel">
+        <h2>Assessment Summary</h2>
+        <p id="summary">Run a security scan to view results.</p>
+        <p id="scanStatus">Waiting for assessment...</p>
+    </section>
+
+    <section class="panel" id="findings">
+        <h2>Vulnerability Findings</h2>
+        <div id="findingsList">No findings available.</div>
+    </section>
+
+    <section class="panel" id="tests">
+        <h2>Security Test Results</h2>
+        <div id="testsList">No test results available.</div>
+    </section>
+
+    <footer>API Sentinel v1.0 | Educational Security Assessment Platform</footer>
+</main>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
